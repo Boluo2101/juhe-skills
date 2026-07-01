@@ -13,11 +13,7 @@ Juhe（惯性聚合系统）相关的 AI 编码 agent skills。需要配合 Juhe
 
 使用前需要先配置 Juhe MCP 服务。
 
-### 1. 获取 API 密钥
-
-~~在 [juhe.plus](https://juhe.plus) 注册获取 `X-Secret-Key`。~~ 目前为内测阶段，请联系作者获取密钥。
-
-### 2. 配置 MCP
+### 配置 MCP
 
 在 `opencode.json` 中添加：
 
@@ -37,7 +33,7 @@ Juhe（惯性聚合系统）相关的 AI 编码 agent skills。需要配合 Juhe
 
 也支持 Claude Code、Cursor 等支持 MCP 协议的工具，配置方式类似。
 
-### 3. 安装 Skills
+### 安装 Skills
 
 ```bash
 npx skills add Boluo2101/juhe-skills
