@@ -387,7 +387,7 @@ urls_list(searchKey="关键词", limit=各档位搜索量上限见四档差异�
 
 用户回复"保存"后，执行以下流程：
 
-1. **查分类** — `juhe_memory_category_list` 获取分类列表。为空则询问用户是否创建（同意则 `juhe_memory_category_create`，拒绝则用默认分类）。有分类则列出供选择。
+1. **查分类** — `juhe_memory_category_list`（即 `category_list`）获取分类列表，默认只返根分组，需要子分组时显式传 `parentId='all'`。为空则询问用户是否创建（同意则 `juhe_memory_category_create`，拒绝则用默认分类）。有分类则列出供选择。
 
 2. **保存前一致性检查** — 核对 SAVE_FILE 文件内容：章节数是否与 stdout 输出一致（分段标记不计入章节差异）、参考文章是否全部包含、子话题/子章节是否完整、字符数不低于 stdout 输出的 70%。任一不通过 → 禁止保存，先补齐文件写入。
 
